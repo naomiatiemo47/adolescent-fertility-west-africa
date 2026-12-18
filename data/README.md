@@ -1,0 +1,1 @@
+Adolescent fertility rate (births per 1,000 women aged 15-19), World Bank indicator SP.ADO.TFRT, for Ghana, Nigeria, Togo, Cote d'Ivoire and Burkina Faso, 2000-2024. Downloaded from the World Bank API with download_data.py on 2026-11-23.
