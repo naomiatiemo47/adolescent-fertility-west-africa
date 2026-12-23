@@ -51,3 +51,12 @@ def plot(data, title, ylabel, filename):
 
 plot(wide, TITLE_RATES, "Births per 1,000 women aged 15-19", "rates.png")
 plot(gap, TITLE_GAP, "Difference from Ghana (births per 1,000)", "gap.png")
+
+# Average annual rate of change by period
+periods = [(2000, 2010), (2010, 2015), (2015, 2024)]
+results = {}
+for start, end in periods:
+    rate = ((wide.loc[end] / wide.loc[start]) ** (1 / (end - start)) - 1) * 100
+    results[f"{start}-{end}"] = rate
+
+pd.DataFrame(results).round(2).to_csv(tabs / "period_change.csv")
