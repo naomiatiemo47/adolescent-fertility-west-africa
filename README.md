@@ -14,7 +14,7 @@ Descriptive trend analysis: Descriptive trend analysis. For each country, the sc
 - analysis.py: calculates the tables and makes the figures
 - data/: the downloaded CSV
 - outputs/tables and outputs/figures: results
-- paper.pdf: the article [add later]
+- paper.pdf: the article
 
 ## How to run
 pip3 install -r requirements.txt
