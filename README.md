@@ -4,8 +4,7 @@
 Adolescent Fertility in Ghana and Selected West African Countries, 2000-2024: A Comparison of Trends
 
 ## Data
-World Bank indicator SP.ADO.TFRT (adolescent fertility rate, births per 1,000 women aged 15-19), downloaded with download_data.py on 2026-12-09. Countries: Ghana (GHA), Nigeria (NGA), Togo (TGO), Cote d'Ivoire (CIV), Burkina Faso (BFA). Reason for choosing them:Togo, Côte d'Ivoire and Burkina Faso all share a border with Ghana. Nigeria doesn't, but it's close, in the same region and the largest country in West Africa..
-
+World Bank indicator SP.ADO.TFRT (adolescent fertility rate, births per 1,000 women aged 15-19), downloaded with download_data.py on 2026-12-09. Countries: Ghana (GHA), Nigeria (NGA), Togo (TGO), Cote d'Ivoire (CIV), Burkina Faso (BFA). Reason for choosing them: Ghana was selected as the reference country. Burkina Faso, Côte d’Ivoire and Togo were included because they share borders with Ghana. Nigeria was included as a neighbouring West African country with a large population, providing an additional regional comparison.
 ## Method
 Descriptive trend analysis: Descriptive trend analysis. For each country, the script calculates the absolute change, percentage change and compound average annual rate of change in the adolescent fertility rate between 2000 and 2024, and each country's yearly gap from Ghana. It also produces two line charts..
 
@@ -14,7 +13,7 @@ Descriptive trend analysis: Descriptive trend analysis. For each country, the sc
 - analysis.py: calculates the tables and makes the figures
 - data/: the downloaded CSV
 - outputs/tables and outputs/figures: results
-- paper.pdf: the article
+- paper.pdf: Adolescent Fertility Study Final paper.pdf
 
 ## How to run
 pip3 install -r requirements.txt
