@@ -22,3 +22,13 @@ python3 analysis.py
 
 ## LLM use
 I used Claude (Anthropic) to help write and debug the code: download_data.py (saving the data to a folder) and analysis.py (calculations and charts). I checked the results by recalculating Ghana's change by hand and comparing values with the World Bank website. No LLM was used to write the article text.
+
+## Outputs
+
+The analysis generates the following results:
+
+- `summary.csv` – Summary of adolescent fertility rates in 2000 and 2024, including absolute and percentage changes.
+- `gap_from_ghana.csv` – Annual differences between Ghana and each of the four comparison countries.
+- `period_change.csv` – Average annual percentage changes across the periods 2000–2010, 2010–2015 and 2015–2024.
+- `rates.png` – Figure showing adolescent fertility trends across the five countries (2000–2024).
+- `gap.png` – Figure comparing the differences in adolescent fertility rates between Ghana and the comparison countries.
