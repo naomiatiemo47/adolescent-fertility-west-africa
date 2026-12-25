@@ -17,6 +17,7 @@ Descriptive trend analysis: Descriptive trend analysis. For each country, the sc
 
 ## How to run
 pip3 install -r requirements.txt
+python3 download_data.py
 python3 analysis.py
 
 ## LLM use
